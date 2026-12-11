@@ -1,0 +1,19 @@
+// ==UserScript==
+// @name         夸克网盘 TMDB 重命名助手
+// @namespace    https://github.com/baofeidyz/kuake-tmdb-rename
+// @version      0.1.0
+// @description  根据 TMDB 剧集数据预览并安全重命名夸克网盘中的剧集文件
+// @author       baofeidyz
+// @license      MIT
+// @match        https://pan.quark.cn/list*
+// @connect      api.themoviedb.org
+// @grant        GM_getValue
+// @grant        GM_setValue
+// @grant        GM_deleteValue
+// @grant        GM.getValue
+// @grant        GM.setValue
+// @grant        GM.deleteValue
+// @grant        GM_xmlhttpRequest
+// @grant        unsafeWindow
+// @run-at       document-start
+// ==/UserScript==

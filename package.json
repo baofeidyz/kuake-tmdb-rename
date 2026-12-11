@@ -1,0 +1,31 @@
+{
+  "name": "kuake-tmdb-renamer",
+  "version": "0.1.0",
+  "description": "基于 TMDB 元数据的夸克网盘剧集批量重命名 Tampermonkey 用户脚本",
+  "private": true,
+  "type": "module",
+  "author": "baofeidyz",
+  "license": "MIT",
+  "keywords": [
+    "kuake",
+    "quark-cloud-drive",
+    "tampermonkey",
+    "tmdb",
+    "userscript",
+    "renamer"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/baofeidyz/kuake-tmdb-rename.git"
+  },
+  "homepage": "https://github.com/baofeidyz/kuake-tmdb-rename#readme",
+  "bugs": {
+    "url": "https://github.com/baofeidyz/kuake-tmdb-rename/issues"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "npm test && npm run build"
+  },
+  "engines": { "node": ">=20" }
+}
